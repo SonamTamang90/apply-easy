@@ -4,9 +4,7 @@
 
 ApplyEasy is a modern job application management platform built with Next.js 15, React 19, and TypeScript. Featuring a complete design system, responsive UI components, and production-ready frontend architecture optimized for SaaS applications.
 
-> **🚀 Active Development:** Landing page and authentication UI are live! Dashboard features are coming soon. ⭐ **Star this repo** to stay updated on new releases!
-
-> **Project Scope:** This is a complete frontend implementation with UI components, forms, validation, and theming. Backend integration (authentication, database, APIs) is not included.
+> **Project Scope:** Complete frontend implementation with UI components, forms, and validation. Backend integration (authentication, database, APIs) is not included.
 
 ## Features
 
@@ -40,44 +38,6 @@ ApplyEasy is a modern job application management platform built with Next.js 15,
 - Comprehensive color palette with semantic naming
 - Responsive breakpoints (mobile, tablet, desktop)
 - Accessible form controls and ARIA labels
-- Dark/light theme support
-
-### 🚀 Coming Soon
-
-**Dashboard Experience** _(In Active Development)_
-
-An exceptional dashboard experience is being crafted to transform how you manage your job applications. Here's what's on the way:
-
-**Application Analytics**
-
-- Real-time metrics tracking your job search progress
-- Visual insights into application trends and success rates
-- Performance indicators to optimize your strategy
-- Beautiful charts and data visualizations
-
-**Smart Application Management**
-
-- Advanced data tables with powerful sorting and filtering
-- Track all applications with status updates (Applied, Interview, Offer, Rejected)
-- Expandable views with detailed application information
-- Quick actions and bulk operations
-
-**Intelligent Navigation**
-
-- Collapsible sidebar with organized sections
-- Quick access to resumes, cover letters, and documents
-- Seamless navigation between all features
-- Mobile-optimized responsive layout
-
-**Premium Features Coming**
-
-- AI-powered cover letter generator
-- Resume builder with smart suggestions
-- Job discovery and recommendations
-- Interview preparation tools
-- Application deadline reminders
-
-> **Stay tuned!** Follow this repository or star it to get notified when the dashboard launches. Something special is being built. 🎯
 
 ## Technology Stack
 
@@ -91,7 +51,6 @@ An exceptional dashboard experience is being crafted to transform how you manage
 
 - Tailwind CSS 4 - Utility-first CSS framework
 - shadcn/ui - High-quality component library
-- next-themes - Theme management (dark/light mode)
 - Class Variance Authority (CVA) - Component variant management
 - Tailwind Merge - Smart class merging
 
@@ -145,31 +104,24 @@ npm run start
 ```
 apply-easy/
 ├── app/                              # Next.js App Router
-│   ├── (auth)/                      # Authentication routes ✅
+│   ├── (auth)/                      # Authentication routes
 │   │   ├── sign-in/page.tsx        # Sign in page with form validation
 │   │   ├── sign-up/page.tsx        # Registration page
 │   │   ├── forgot-password/page.tsx # Password recovery
 │   │   └── reset-password/page.tsx  # Password reset with token
 │   │
-│   ├── (dashboard)/                 # Dashboard routes 🚧 (In Development)
-│   │   ├── layout.tsx              # Dashboard layout foundation
-│   │   └── dashboard/              # Main dashboard (Coming Soon)
-│   │
-│   ├── (marketing)/                 # Marketing/landing routes ✅
+│   ├── (marketing)/                 # Marketing/landing routes
 │   │   ├── layout.tsx              # Marketing layout
 │   │   └── page.tsx                # Landing page
 │   │
-│   ├── layout.tsx                   # Root layout with theme provider
+│   ├── layout.tsx                   # Root layout
 │   └── globals.css                  # Tailwind & global styles
 │
 ├── components/                       # React components
-│   ├── auth/                        # Authentication components ✅
+│   ├── auth/                        # Authentication components
 │   │   └── SocialAuth.tsx          # Google OAuth button UI
 │   │
-│   ├── dashboard/                   # Dashboard components 🚧
-│   │   └── (In active development)
-│   │
-│   ├── landing/                     # Landing page components ✅
+│   ├── landing/                     # Landing page components
 │   │   ├── Header.tsx              # Marketing header with navigation
 │   │   ├── HeroSection.tsx         # Hero with CTA and user avatars
 │   │   ├── FeaturesSection.tsx     # 4 feature cards
@@ -183,9 +135,6 @@ apply-easy/
 │   ├── layout/
 │   │   ├── Container.tsx           # Responsive container wrapper
 │   │   └── AuthLayout.tsx          # Auth pages layout wrapper
-│   │
-│   ├── providers/
-│   │   └── ThemeProvider.tsx       # next-themes wrapper
 │   │
 │   └── ui/                          # 60+ shadcn/ui components
 │       ├── button.tsx              # Button variants
@@ -210,7 +159,7 @@ apply-easy/
 │       └── auth.ts                 # Zod schemas for auth forms
 │
 ├── types/
-│   └── dashboard.ts                # TypeScript interfaces for dashboard
+│   └── index.ts                    # TypeScript type definitions
 │
 └── public/
     └── assets/                      # Images and static files
@@ -230,7 +179,6 @@ apply-easy/
 **UI/UX Implementation**
 
 - Fully responsive design (mobile, tablet, desktop)
-- Dark and light theme support with persistent preference
 - 60+ production-ready UI components from shadcn/ui
 - Consistent design system with Tailwind CSS
 - Smooth animations and transitions
@@ -260,14 +208,6 @@ apply-easy/
 
 ### What's Not Included ⚠️
 
-**In Development 🚧**
-
-- Dashboard and application management features (Coming Soon - see roadmap above)
-- Analytics and data visualization
-- Application tracking system
-
-**Requires Backend Integration**
-
 This is a **frontend-only implementation**. The following would require backend integration:
 
 - Database connection and data persistence
@@ -275,7 +215,6 @@ This is a **frontend-only implementation**. The following would require backend 
 - API endpoints for CRUD operations
 - File upload and storage
 - Email sending functionality
-- AI/ML integrations for content generation
 - Real-time data updates
 - Server-side validation and security
 
