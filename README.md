@@ -2,7 +2,7 @@
 
 **Modern Job Application Management Platform - Frontend Implementation**
 
-ApplyEasy is a professionally designed, frontend-focused job application management platform built with Next.js 15, React 19, and TypeScript. This project showcases a complete design system, responsive UI components, and production-ready frontend architecture for a SaaS application.
+ApplyEasy is a modern job application management platform built with Next.js 15, React 19, and TypeScript. Featuring a complete design system, responsive UI components, and production-ready frontend architecture optimized for SaaS applications.
 
 > **🚀 Active Development:** Landing page and authentication UI are live! Dashboard features are coming soon. ⭐ **Star this repo** to stay updated on new releases!
 
